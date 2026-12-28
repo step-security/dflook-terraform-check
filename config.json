@@ -5,8 +5,8 @@
   "action_type": "node",
   "upstream": {
     "repository": "dflook/terraform-check",
-    "synced_tag": "v3.1.0",
-    "synced_commit": "82c4d8ea94b04408094e8349b7f6e4a3e3889a9a",
+    "synced_tag": "v3.1.3",
+    "synced_commit": "bd4b6d2b1524cba4d1ad7eeab8ebde5cb58c6f17",
     "archived": false
   }
 }

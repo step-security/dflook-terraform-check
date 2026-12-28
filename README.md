@@ -199,6 +199,10 @@ output cannot masquerade as an instruction to the runner:
             apt-get install -y jq
 ```
 
+Each command is printed to the workflow log before it runs, including any values
+it uses. `::add-mask::` has no effect in this script, so it cannot hide a value
+fetched at runtime. If the commands use secrets, start the script with `set +x`.
+
 ## Development
 
 Version resolution, downloading, backend init, workspace selection, plan
